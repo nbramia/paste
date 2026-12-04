@@ -34,10 +34,6 @@ Development uses these skills and commands:
 | `/draft-issue` | Scope work into well-defined GitHub issues with acceptance criteria |
 | `/implement` | Take a change from request to merged: subagents build it, another model tries to break it, it gets verified |
 | `ship <pr>` | Wait for checks, merge, clean up, watch the deploy |
-| `/catchup` | Summarize recent project activity |
-| `/standup` | Generate a daily status update |
-| `/stale` | Find stale PRs, orphan branches, dead issues |
-| `/mine-for-ideas` | Analyze a topic and produce structured recommendations |
 
 ### Hooks — Automated Guardrails
 

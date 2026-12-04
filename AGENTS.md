@@ -137,10 +137,6 @@ Stop and ask a human before implementing any of these:
 | `/draft-issue` | Create GitHub issues optimized for agent implementation |
 | `/implement` | Build with subagents, adversarial review, verification |
 | `ship <pr>` | Wait for checks, merge, clean up, watch the deploy |
-| `/catchup` | Summarize recent project activity |
-| `/standup` | Personal daily summary |
-| `/stale` | Find stale PRs, orphan branches, dead issues |
-| `/mine-for-ideas` | Analyze a topic and surface actionable ideas |
 
 ## Framework Philosophy
 
